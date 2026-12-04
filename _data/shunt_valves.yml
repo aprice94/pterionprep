@@ -188,9 +188,15 @@
     - {s: "PL 2.5", p: 145, up: 157}
   mri: {level: check, label: "Designed to withstand unintended change up to 3.0 T", after: "Medtronic still advises verifying the performance level after MRI. MR Conditional 1.5/3 T (max spatial gradient 1900 G/cm)."}
   xray:
+    img: "stratamr-costello2020.jpg"
+    type: diagram
+    caption: "Diagram of the first-generation StrataMR dial (levels 0.5–2.5). StrataMR II looks similar on X-ray but adds an extra tantalum marker; Medtronic shows the valve itself on its product page (link below)."
+    credit: src
+    src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 7B"
+    src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
     features:
       - "An additional tantalum marker distinguishes StrataMR II from the first-generation StrataMR (FDA K212641)."
-    ext: {t: "No openly licensed radiograph yet — see Medtronic's StrataMR II materials", u: "https://www.medtronic.com/en-us/healthcare-professionals/products/neurological/hydrocephalus-therapy/shunts-valves/strata-mr-ii-adjustable-pressure-valve-shunt.html"}
+    ext: {t: "Medtronic StrataMR II product page", u: ""}
   adjust: "StrataMR four-tool set (locator, guider, indicator, adjustment — 45909SMR); tools are not position-dependent."
   recalls:
     - "Predecessor StrataMR (2016): FDA Class 1 recall Z-1702-2017 (2/22/2017–9/19/2017) — locator-tool misalignment could set the rotor wrong → higher opening pressure and underdrainage."
@@ -302,6 +308,12 @@
   settings: [{s: "1", p: 50}, {s: "2", p: 110}, {s: "3", p: 170}]
   mri: {level: high, label: "No magnetic lock", after: "Check the setting before and after MRI."}
   xray:
+    img: "sophy-sm3-sophysa.jpg"
+    type: diagram
+    caption: "Sophy valve, top view. The titanium studs [10] on the right mark the rotor positions — three on the SM3 (eight on the SM8). [2] suture holes, [4] flow arrow."
+    credit: src
+    src_t: "Sophysa — Sophy adjustable pressure valve IFU (NT110), Fig. 3"
+    src_u: "https://www.sophysa.com/wp-content/uploads/2023/05/NT110_ML_SD_Rev000_2019-10-1.pdf?dl=1"
     features: ["Studs on the right side mark the 3 rotor positions (Sophysa IFU)."]
   sources:
     - {t: "Sophysa — Sophy valve IFU (NT110_ML_SD Rev000, 2019-10)", u: "https://www.sophysa.com/wp-content/uploads/2023/05/NT110_ML_SD_Rev000_2019-10-1.pdf?dl=1"}
@@ -389,10 +401,17 @@
   range_text: "Fixed DP unit 0 / 5 / 10 / 15 cmH2O (FX800T–FX803T) · gravitational unit continuously adjustable 0–40 cmH2O"
   mri: {level: ok, label: "MR Conditional ≤3 T — no setting change; Active-Lock", after: "Miethke: no X-ray verification after MRI needed."}
   xray:
+    img: "mblue-miethke.jpg"
+    caption: "X-ray with Miethke's reading key: the triangular tip points to the gravitational setting (0–40 cmH₂O); no setting is possible in the sector between 40 and 0."
+    credit: src
+    src_t: "Miethke — M.blue & M.blue plus brochure (EN), p. 19"
+    src_u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Verstellbare_Ventile/M.blue/M.blue_Brochure_EN.pdf"
+    more: "mblue-dp-coding-miethke.jpg"
+    more_caption: "Coding burr holes at the outlet identify the fixed DP unit: 0, 5, 10 or 15 cmH₂O."
+    more_credit: src
     features:
       - "Round titanium valve; gravitational coding holes every 4 cmH2O (0–40) around the rim, with a triangular tip pointing at the set value and a non-adjustable sector between 40 and 0."
       - "Coding burr holes at the outlet give the DP unit: none = 0, one = 5, two = 10, three = 15 cmH2O."
-    ext: {t: "No openly licensed radiograph yet — see Miethke's M.blue radiographic guide (brochure p. 19)", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Verstellbare_Ventile/M.blue/M.blue_Brochure_EN.pdf"}
   adjust: "M.blue plus instruments: compass with floater (locate + read), adjustment ring (light pressure releases the rotor brake)."
   pearls:
     - "Miethke starting levels (DP 5 for all; upright total in brackets): <5 y grav 20 (25); ≥5 y 25 (30); adults 25 (30) [<1.60 m 20 (25); >1.80 m 30 (35)]; adults >65 y 20 (25) [<1.60 m 15 (20); >1.80 m 25 (30)]. Lower the gravitational unit for low mobility or high BMI."
@@ -418,8 +437,12 @@
   range_text: "DP 0–20 cmH2O + gravitational 0–40 cmH2O (FX804T)"
   mri: {level: ok, label: "MR Conditional ≤3 T — no setting change", after: "Miethke: no verification after MRI needed."}
   xray:
+    img: "mblue-plus-miethke.jpg"
+    caption: "Left: the adjustable DP unit (proGAV 2.0 type) set to 14 cmH₂O. Right: the M.blue gravitational unit set to 20 cmH₂O."
+    credit: src
+    src_t: "Miethke — M.blue plus IFU (IFU_12 V02), Fig. 5 and 7"
+    src_u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Verstellbare_Ventile/M.blue/IFU_12_DE_EN_FR_ES_PT_IT_V02_WEB.pdf"
     features: ["Two round titanium units in series: the proGAV 2.0-type DP rotor and the M.blue gravitational dial."]
-    ext: {t: "See Miethke M.blue brochure", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Verstellbare_Ventile/M.blue/M.blue_Brochure_EN.pdf"}
   adjust: "M.blue plus instruments adjust both units."
   sources:
     - {t: "Miethke — M.blue & M.blue plus brochure (EN)", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Verstellbare_Ventile/M.blue/M.blue_Brochure_EN.pdf"}
@@ -442,8 +465,12 @@
   range_text: "0–40 cmH2O (preset 20); Miethke recommends pairing with a 5 cmH2O DP unit"
   mri: {level: ok, label: "MR Conditional ≤3 T — no setting change", after: "Miethke: verification after MRI is not required."}
   xray:
+    img: "prosa-miethke.jpg"
+    caption: "proSA set to 31 cmH₂O. The rotor tip points to the setting; the cut-out in the casing ring (top left) marks orientation."
+    credit: src
+    src_t: "Miethke — proSA IFU (IFU_38 V09), Fig. 13"
+    src_u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Verstellbare_Ventile/proSA/IFU_38_DE_EN_FR_ES_V09_WEB.pdf"
     features: ["The rotor tip indicates the setting; a cut-out in the casing ring marks orientation."]
-    ext: {t: "See Miethke proSA IFU", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Verstellbare_Ventile/proSA/IFU_38_DE_EN_FR_ES_V09_WEB.pdf"}
   adjust: "proSA Verification Tool + Adjustment Tool / Checkmate (masterdisc to check the tool)."
   sources:
     - {t: "Miethke — proSA IFU (IFU_38 V09)", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Verstellbare_Ventile/proSA/IFU_38_DE_EN_FR_ES_V09_WEB.pdf"}
@@ -521,8 +548,12 @@
     - {s: "High", p: 157.5, lo: 145, hi: 170}
   mri: {level: none, label: "Non-metallic — no MRI/CT interference", after: "No setting check needed."}
   xray:
+    img: "csf-flow-control-costello2020.jpg"
+    caption: "Left: a medium-pressure valve on X-ray — the body is invisible; only the small radiopaque dot code shows. Right: the code for each pressure version."
+    credit: src
+    src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 10"
+    src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
     features: ["Radiolucent body; radiopaque dot code: Low-Low none, Low 1 dot, Medium 2 dots, High 3 dots."]
-    ext: {t: "No openly licensed radiograph yet — see Medtronic catalog p. 14", u: "https://storage.mtender.gov.md/get/62e32610-8126-48d5-b9e5-1492eacedf07-1756970341681"}
   sources:
     - {t: "Medtronic — CSF Management product catalog (UC201709479bEN, ©2020), p. 14", u: "https://storage.mtender.gov.md/get/62e32610-8126-48d5-b9e5-1492eacedf07-1756970341681"}
 
@@ -541,8 +572,16 @@
   settings: [{s: "L (Low)", p: 50}, {s: "M (Medium)", p: 110}, {s: "H (High)", p: 170}]
   mri: {level: none, label: "Monopressure — no setting to change (artifact ~9–12 mm)", after: "No setting check needed."}
   xray:
-    features: ["Small low-profile valve; much smaller artifact than the adjustable Sophysa valves."]
-    ext: {t: "See Sophysa SM1 brochure", u: "https://www.sophysa.com/wp-content/uploads/2026/05/SM1-Brochure-2026.pdf?dl=1"}
+    img: "sophy-sm1-sophysa.jpg"
+    type: diagram
+    caption: "Sophysa's X-ray identification chart: 1 dot = SM1-L (50 mmH₂O), 2 dots = SM1-M (110), 3 dots = SM1-H (170)."
+    credit: src
+    src_t: "Sophysa — Sophy Mini SM1 brochure (2026)"
+    src_u: "https://www.sophysa.com/wp-content/uploads/2026/05/SM1-Brochure-2026.pdf?dl=1"
+    more: "sophy-sm1-photo-sophysa.jpg"
+    more_caption: "The valve: transparent polysulfone body, 16 mm across."
+    more_credit: src
+    features: ["Small low-profile valve; much smaller artifact than the adjustable Sophysa valves.", "Radiopaque dots give the pressure: 1 dot = 50, 2 dots = 110, 3 dots = 170 mmH2O (Sophysa brochure)."]
   sources:
     - {t: "Sophysa — Sophy Mini SM1 brochure (2026)", u: "https://www.sophysa.com/wp-content/uploads/2026/05/SM1-Brochure-2026.pdf?dl=1"}
 
@@ -567,8 +606,12 @@
     - {s: "10 / 30", p: 100, up: 300}
   mri: {level: none, label: "MR Conditional ≤3 T; fixed", after: "No setting check needed."}
   xray:
+    img: "gav-2-miethke.jpg"
+    caption: "X-ray code for each pressure pair (lying / upright, cmH₂O)."
+    credit: src
+    src_t: "Miethke — GAV 2.0 IFU (IFU_61 V04), Fig. 4"
+    src_u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/GAV_2.0/IFU_61_DE_EN_FR_ES_PT_IT_V04_PRINT.pdf"
     features: ["Titanium valve; pressure-level coding visible on X-ray."]
-    ext: {t: "See Miethke GAV 2.0 IFU", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/GAV_2.0/IFU_61_DE_EN_FR_ES_PT_IT_V04_PRINT.pdf"}
   sources:
     - {t: "Miethke — GAV 2.0 IFU (IFU_61 V04)", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/GAV_2.0/IFU_61_DE_EN_FR_ES_PT_IT_V04_PRINT.pdf"}
 
@@ -593,8 +636,12 @@
     - {s: "10 / 50", p: 100, up: 500}
   mri: {level: none, label: "MR Conditional ≤3 T; fixed", after: "No setting check needed."}
   xray:
+    img: "gav-miethke.jpg"
+    caption: "GAV 10/40 cmH₂O."
+    credit: src
+    src_t: "Miethke — GAV IFU (IFU_60 V13), Fig. 5"
+    src_u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/GAV/IFU_60_DE_EN_FR_ES_IT_V13_WEB.pdf"
     features: ["Titanium valve with an X-ray pressure code (e.g., the IFU's example image is the 10/40 cmH2O model)."]
-    ext: {t: "See Miethke GAV IFU", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/GAV/IFU_60_DE_EN_FR_ES_IT_V13_WEB.pdf"}
   pearls:
     - "Choose the upright pressure from the height difference between the third ventricle and the diaphragm (Miethke)."
   sources:
@@ -621,8 +668,12 @@
     - {s: "9 / 29", p: 90, up: 290}
   mri: {level: none, label: "MR Conditional ≤3 T; fixed", after: "No setting check needed."}
   xray:
+    img: "paedigav-miethke.jpg"
+    caption: "paediGAV 9/24 cmH₂O."
+    credit: src
+    src_t: "Miethke — paediGAV IFU (GBA_40), Fig. 5"
+    src_u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/paediGAV/GBA_40_16_1120_FG.pdf"
     features: ["Coding rings identify the pressure combination."]
-    ext: {t: "See Miethke paediGAV IFU", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/paediGAV/GBA_40_16_1120_FG.pdf"}
   pearls:
     - "Miethke recommendations: <6 months 4/24; 6 months–5 years 9/24; >5 years 9/29 cmH2O."
   sources:
@@ -646,8 +697,12 @@
   range_text: "Lying 5 / 10 (standard) / 13 / 16 cmH2O · upright 30 / 40 / 50 cmH2O"
   mri: {level: none, label: "MR Conditional ≤3 T; fixed", after: "No setting check needed."}
   xray:
+    img: "dsv-miethke.jpg"
+    caption: "DualSwitch valve, pressure levels 13/30 cmH₂O."
+    credit: src
+    src_t: "Miethke — DUALSWITCH VALVE IFU (IFU_01 V10), Fig. 10"
+    src_u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/DSV/IFU_01_DE_EN_FR_ES_IT_V10_WEB.pdf"
     features: ["Low-pressure code sits next to the ball switch (white dot); the high-pressure code is farther from it."]
-    ext: {t: "See Miethke DSV IFU", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/DSV/IFU_01_DE_EN_FR_ES_IT_V10_WEB.pdf"}
   pearls:
     - "Pick the high side just above (Monro-to-diaphragm distance − 5 cm) so standing IVP stays −5 to +5 cmH2O (Miethke)."
   sources:
@@ -668,8 +723,16 @@
   settings: [{s: "0", p: 0}, {s: "5", p: 50}, {s: "10", p: 100}, {s: "15", p: 150}]
   mri: {level: none, label: "MR Conditional ≤3 T; fixed", after: "No setting check needed."}
   xray:
+    img: "mininav-miethke.jpg"
+    type: diagram
+    caption: "How each pressure level shows on X-ray: the shapes of the two valve ends."
+    credit: src
+    src_t: "Miethke — miniNAV brochure (EN), p. 2"
+    src_u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/miniNAV/miniNAV_Brochure_EN.pdf"
+    more: "mininav-render-miethke.jpg"
+    more_caption: "Cut-away: ball-in-cone with a spiral spring."
+    more_credit: src
     features: ["Pressure coded by the valve-end shapes (e.g., concave proximal + convex distal = 5 cmH2O)."]
-    ext: {t: "See Miethke miniNAV brochure", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/miniNAV/miniNAV_Brochure_EN.pdf"}
   sources:
     - {t: "Miethke — miniNAV brochure (EN)", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/miniNAV/miniNAV_Brochure_EN.pdf"}
 
@@ -729,8 +792,12 @@
   settings: [{s: "10", p: 0, up: 100}, {s: "15", p: 0, up: 150}, {s: "20", p: 0, up: 200}, {s: "25", p: 0, up: 250}, {s: "30", p: 0, up: 300}, {s: "35", p: 0, up: 350}]
   mri: {level: none, label: "MR Conditional ≤3 T; fixed", after: "No setting check needed."}
   xray:
+    img: "sa-2-miethke.jpg"
+    caption: "X-ray code for each pressure level (10–35 cmH₂O)."
+    credit: src
+    src_t: "Miethke — SHUNTASSISTANT 2.0 IFU (IFU_34 V04), Fig. 4"
+    src_u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/SA_2.0/IFU_34_DE_EN_FR_ES_PT_IT_V04_WEB.pdf"
     features: ["Small titanium cylinder; pressure level coded on X-ray."]
-    ext: {t: "See Miethke SA 2.0 IFU", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/SA_2.0/IFU_34_DE_EN_FR_ES_PT_IT_V04_WEB.pdf"}
   pearls:
     - "Implant parallel to the body axis: chest wall in adults, behind the ear in children; abdomen/back for LP shunts."
   sources:
@@ -752,8 +819,12 @@
   settings: [{s: "paediSA 10", p: 0, up: 100}, {s: "15", p: 0, up: 150}, {s: "20", p: 0, up: 200}, {s: "25", p: 0, up: 250}, {s: "30", p: 0, up: 300}, {s: "35", p: 0, up: 350}]
   mri: {level: none, label: "MR Conditional ≤3 T; fixed", after: "No setting check needed."}
   xray:
+    img: "sa-miethke.jpg"
+    caption: "a) paediSHUNTASSISTANT 10 cmH₂O; b) SHUNTASSISTANT 20 cmH₂O."
+    credit: src
+    src_t: "Miethke — paediSHUNTASSISTANT / SHUNTASSISTANT IFU (IFU_30 V11), Fig. 5"
+    src_u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/paediGAV/IFU_30_DE_EN_FR_ES_IT_V11_WEB_120122.pdf"
     features: ["Ring-coded titanium cylinder; on a supine film the tantalum ball sits a little farther from its seat than on a standing film."]
-    ext: {t: "See Miethke SHUNTASSISTANT IFU", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/nicht_verstellbare_Ventile/paediGAV/IFU_30_DE_EN_FR_ES_IT_V11_WEB_120122.pdf"}
   pearls:
     - "Miethke sizing method: (DP valve + SA) ≈ (diaphragm → foramen of Monro distance) − 5 cm. Example: 42 cm, DP 13 → choose SA 25 → standing IVP ≈ −4 cmH2O."
   sources:
@@ -775,8 +846,13 @@
   settings: [{s: "SX-200", p: 0, up: 200}]
   mri: {level: none, label: "MR Conditional with Polaris/Sophy systems; fixed", after: "No setting check needed."}
   xray:
+    img: "siphonx-sophysa.jpg"
+    type: photo
+    caption: "Product photo (no X-ray published). The tantalum weight ball (dark sphere) is the radiopaque part."
+    credit: src
+    src_t: "Sophysa — SiphonX brochure (Rev003, 11/2024)"
+    src_u: "https://www.sophysa.com/wp-content/uploads/2023/05/Product-Brochure-SiphonX-EN.pdf?dl=1"
     features: ["Small in-line device distal to the valve (pre-attached on Polaris -SX models)."]
-    ext: {t: "See Sophysa SiphonX brochure", u: "https://www.sophysa.com/wp-content/uploads/2023/05/Product-Brochure-SiphonX-EN.pdf?dl=1"}
   sources:
     - {t: "Sophysa — SiphonX brochure (DC-SX(EN) Rev003, 11/2024)", u: "https://www.sophysa.com/wp-content/uploads/2023/05/Product-Brochure-SiphonX-EN.pdf?dl=1"}
     - {t: "Sophysa — Polaris valve IFU (NT118)", u: "https://www.sophysa.com/wp-content/uploads/2023/05/NT118_rev007_24_08_2015_EN_FR.pdf?dl=1"}
@@ -796,6 +872,12 @@
   not_convertible_reason: "Adds flow-dependent resistance, not a fixed upright pressure. Does not activate at low CSF flow."
   mri: {level: none, label: "No setting", after: "—"}
   xray:
+    img: "siphonguard-integra.jpg"
+    type: photo
+    caption: "HAKIM right-angle valve with integrated SiphonGuard, and the SiphonGuard cut away (ball-and-cone with spring). No manufacturer X-ray is published."
+    credit: src
+    src_t: "Integra — Codman HAKIM Programmable Valve System brochure"
+    src_u: "https://app.sales.integralife.com/csf-management/programmable-valves/chpv/hakim-programmable-valve-system-brochure-en.pdf"
     features: ["Rigid in-line chamber distal to the valve mechanism."]
   pearls:
     - "Prime slowly (~0.5 mL/min) — fast priming can trigger the closed (secondary-path) state."
@@ -837,6 +919,11 @@
   not_convertible_reason: "Regulates flow, not opening pressure — no setting maps to a single pressure."
   mri: {level: none, label: "MR Conditional ≤3 T (max gradient 3500 G/cm); flow characteristics unaffected", after: "No setting."}
   xray:
+    img: "osv-ii-integra.jpg"
+    caption: "OSV II Low Pro (left) and OSV II (right)."
+    credit: src
+    src_t: "Integra — OSV II Valve System IFU (BL515010 Rev A), Fig. 8"
+    src_u: "https://app.sales.integralife.com/csf-management/flow-regulation-valves/ifus/integra-osvii-valve-unit-valve-system-low-pro-ifu-rev-a.pdf"
     features: ["Low Flow model has a black radiopaque flow-direction arrow that distinguishes it from OSV II."]
   pearls:
     - "OSV II for drainage ≈ CSF secretion (18–30 mL/h); Low Flow model for 8–17 mL/h."
@@ -858,6 +945,11 @@
   not_convertible_reason: "Sets flow resistance, not an opening pressure."
   mri: {level: ok, label: "MR Conditional ≤3 T — no setting change", after: "Miethke: verification after MRI is not required."}
   xray:
+    img: "mflow-miethke.jpg"
+    caption: "M.flow set to throttle level 4."
+    credit: src
+    src_t: "Miethke — M.flow IFU (IFU_18 V2.1), Fig. 9"
+    src_u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Verstellbare_Ventile/M.flow/IFU_18_DE_EN_FR_ES_PT_IT_NL_V2.1_WEB.pdf"
     features: ["Titanium unit with a rotor; combined with an M.blue."]
   sources:
     - {t: "Miethke — M.flow IFU (IFU_18 V2.1)", u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Verstellbare_Ventile/M.flow/IFU_18_DE_EN_FR_ES_PT_IT_NL_V2.1_WEB.pdf"}

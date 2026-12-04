@@ -4,22 +4,14 @@ title: "Shunt Valve Pressure Converter"
 description: "Convert any shunt valve setting to mmH2O, cmH2O and mmHg, and find the closest equivalent setting on every other valve — lying or upright, with add-on gravitational units."
 category: "Shunts"
 tags: ["shunt", "valve", "converter", "programmable", "hydrocephalus", "mmH2O", "mmHg"]
+toc: false
 ---
 
 <h1>Shunt Valve Pressure Converter</h1>
 
-<div class="tool-hero compact">
-  <div>
-    <span class="eyebrow">Shunts · Converter</span>
-    <h2>Valve setting → pressure → the equivalent setting on any other valve</h2>
-    <p>Pick a valve and setting (or type a pressure). The converter shows the opening pressure in mmH₂O, cmH₂O, mmHg and kPa, then finds the closest setting on every other valve — for the patient lying or upright, including add-on gravitational units. Gravitational valves are entered as a differential-pressure (DP) unit plus a gravitational unit.</p>
-  </div>
-  <div class="tool-stat-grid">
-    <a href="{{ '/shunts/' | relative_url }}"><b>📘 How valves work</b><span>Physics, valve types, siphon &amp; gravity devices</span></a>
-    <a href="{{ '/shunts/valves/' | relative_url }}"><b>🗂️ Valve library</b><span>Every setting table, MRI rule and X-ray</span></a>
-    <a href="{{ '/shunts/xray-id/' | relative_url }}"><b>🩻 Identify by X-ray</b><span>Radiographic gallery</span></a>
-  </div>
-</div>
+{% include shunt-nav.html active="converter" %}
+
+<p class="sv-lead"><b>1.</b> Pick the patient's valve and setting (or type a pressure). <b>2.</b> Read the opening pressure in every unit. <b>3.</b> See the closest setting on every other valve, lying or upright. Gravitational valves are entered as a differential-pressure (DP) unit plus a gravitational unit.</p>
 
 <div class="sv-warn" role="note"><strong>Equivalent ≠ identical.</strong> Manufacturers measure at different flow rates (5, 10, 20 mL/h or 5–50 mL/h ranges), tolerances are ±10–35 mmH₂O, catheters add resistance, and siphon/gravity devices behave differently. Use the result as a <em>starting estimate</em> and confirm against the implant record and the device IFU.</div>
 
@@ -87,6 +79,7 @@ tags: ["shunt", "valve", "converter", "programmable", "hydrocephalus", "mmH2O", 
   <li><strong>Upright</strong> comparisons use: the same pressure for valves with no posture device; the manufacturer's −50 cmH₂O hydrostatic chart for Medtronic Delta-chamber valves (Strata II, StrataMR II, Delta); <strong>DP + gravitational unit</strong> for Miethke gravitational valves and add-ons; <strong>+200 mmH₂O</strong> for Sophysa SiphonX; the high-pressure chamber for the DualSwitch valve.</li>
   <li>Where a manufacturer publishes a range (e.g., Medtronic 5 → 50 mL/h), the <strong>midpoint</strong> is used as nominal — the same value Medtronic's StrataVarius displays — and the range is shown.</li>
   <li>Flow-regulating valves (OSV II, M.flow), the flow-activated SiphonGuard, and valves without published per-setting pressures (Integra DP, Spitz-Holter, Integra GCA) are in the <a href="{{ '/shunts/valves/' | relative_url }}">valve library</a> but cannot be converted.</li>
+  <li>Look at the settings just below and above the closest match too, and choose using the clinical picture — not only the smallest difference.</li>
   <li>Ties go to the lower pressure. Every value traces to a manufacturer document or FDA record linked in the <a href="{{ '/shunts/valves/' | relative_url }}">valve library</a>.</li>
 </ul>
 

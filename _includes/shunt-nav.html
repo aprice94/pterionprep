@@ -1,0 +1,6 @@
+<nav class="sv-tabs" aria-label="Shunt pages">
+  <a href="{{ '/shunts/' | relative_url }}"{% if include.active == "primer" %} aria-current="page"{% endif %}><span aria-hidden="true">📘</span> How valves work</a>
+  <a href="{{ '/shunts/valves/' | relative_url }}"{% if include.active == "valves" %} aria-current="page"{% endif %}><span aria-hidden="true">🗂️</span> Valve library</a>
+  <a href="{{ '/shunts/converter/' | relative_url }}"{% if include.active == "converter" %} aria-current="page"{% endif %}><span aria-hidden="true">🔁</span> Converter</a>
+  <a href="{{ '/shunts/xray-id/' | relative_url }}"{% if include.active == "xray" %} aria-current="page"{% endif %}><span aria-hidden="true">🩻</span> Identify by X‑ray</a>
+</nav>

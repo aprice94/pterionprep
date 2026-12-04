@@ -99,7 +99,7 @@
     var article = document.querySelector('.prose');
 
     // "On this page" table of contents for long guide pages
-    if (article && !isHome) {
+    if (article && !isHome && {% if page.toc == false %}false{% else %}true{% endif %}) {
       var h2s = article.querySelectorAll('h2');
       if (h2s.length >= 3) {
         var d = document.createElement('details');

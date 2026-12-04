@@ -4,39 +4,53 @@ title: "Shunt Valve Library — Settings, Pressures, MRI & X-ray"
 description: "Every shunt valve setting in mmH2O, cmH2O and mmHg, with tolerances, MRI behaviour, X-ray identification and manufacturer sources — Codman/Integra, Medtronic, Sophysa, Miethke."
 category: "Shunts"
 tags: ["shunt", "valve", "programmable", "Strata", "Hakim", "Certas", "Polaris", "Sophy", "proGAV", "M.blue", "MRI"]
+toc: false
 ---
 {%- assign MMHG = 0.0735559 -%}
 <h1>Shunt Valve Library</h1>
 
-<div class="tool-hero compact">
-  <div>
-    <span class="eyebrow">Shunts · Library</span>
-    <h2>Every valve, every setting — in mmH₂O, cmH₂O and mmHg</h2>
-    <p>Settings, tolerances, MRI rules, X-ray identification, adjustment tools and recalls for {{ site.data.shunt_valves | size }} valves and add-on devices — each value transcribed from the manufacturer's instructions for use, brochure or FDA record linked on the card.</p>
-  </div>
-  <div class="tool-stat-grid">
-    <a href="{{ '/shunts/converter/' | relative_url }}"><b>🔁 Converter</b><span>Find the equivalent setting on another valve</span></a>
-    <a href="{{ '/shunts/' | relative_url }}"><b>📘 How valves work</b><span>Start here if the physics is rusty</span></a>
-    <a href="{{ '/shunts/xray-id/' | relative_url }}"><b>🩻 Identify by X-ray</b><span>Radiographic gallery</span></a>
-  </div>
-</div>
+{% include shunt-nav.html active="valves" %}
+
+<p class="sv-lead">Every valve and add-on device ({{ site.data.shunt_valves | size }} in all), grouped by type. Each card gives the settings in mmH₂O, cmH₂O and mmHg, what MRI does to it, how it looks on X-ray, and the manufacturer document every number comes from.</p>
+
+{%- assign groups = "programmable|fixed|addon|flow" | split: "|" -%}
 
 <div class="sv-filters" role="search">
-  <input id="sv-q" type="search" placeholder="Filter valves (e.g., Strata, Sophysa, gravitational)…" aria-label="Filter valves">
-  <button class="sv-chip" data-kind="" aria-pressed="true">All</button>
-  <button class="sv-chip" data-kind="programmable" aria-pressed="false">Programmable</button>
-  <button class="sv-chip" data-kind="fixed" aria-pressed="false">Fixed</button>
-  <button class="sv-chip" data-kind="addon" aria-pressed="false">Add-on devices</button>
-  <button class="sv-chip" data-kind="flow" aria-pressed="false">Flow-regulated</button>
+  <input id="sv-q" type="search" placeholder="Search (e.g., Strata, Sophysa, gravitational)…" aria-label="Search valves">
+  <select id="sv-jump" aria-label="Jump to a valve">
+    <option value="">Jump to a valve…</option>
+    {%- for g in groups %}
+    {%- case g -%}{%- when "programmable" -%}{%- assign glabel = "Programmable valves" -%}{%- when "fixed" -%}{%- assign glabel = "Fixed-pressure valves" -%}{%- when "addon" -%}{%- assign glabel = "Add-on siphon & gravity devices" -%}{%- else -%}{%- assign glabel = "Flow-regulated valves" -%}{%- endcase %}
+    <optgroup label="{{ glabel }}">{% for v in site.data.shunt_valves %}{% if v.kind == g %}<option value="{{ v.id }}">{{ v.name }}</option>{% endif %}{% endfor %}</optgroup>
+    {%- endfor %}
+  </select>
+  <span class="sv-chips">
+    <button class="sv-chip" data-kind="" aria-pressed="true">All</button>
+    <button class="sv-chip" data-kind="programmable" aria-pressed="false">Programmable</button>
+    <button class="sv-chip" data-kind="fixed" aria-pressed="false">Fixed</button>
+    <button class="sv-chip" data-kind="addon" aria-pressed="false">Add-ons</button>
+    <button class="sv-chip" data-kind="flow" aria-pressed="false">Flow-regulated</button>
+  </span>
 </div>
 
-<p class="sv-small"><b>DP = differential pressure.</b> A DP valve opens when the pressure difference across it exceeds its setting. In gravitational valves the DP unit sets the lying opening pressure, and the gravitational unit adds to it only when upright.</p>
+<div class="sv-key">
+  <div><b>DP = differential pressure.</b> A DP valve opens when the pressure difference across it exceeds its setting. In gravitational valves the DP unit sets the lying pressure; the gravitational unit adds to it only upright.</div>
+  <div><b>MRI tag:</b> <span class="sv-pill sv-mri-ok">no setting change</span> <span class="sv-pill sv-mri-check">MRI-resistant — still confirm</span> <span class="sv-pill sv-mri-high">MRI may change the setting</span></div>
+  <div><b>Units:</b> cmH₂O = mmH₂O ÷ 10 · mmHg = mmH₂O × 0.0736. Medtronic publishes a range (5 → 50 mL/h); the value shown is its midpoint, as on the StrataVarius.</div>
+</div>
+<p class="sv-small sv-empty" id="sv-empty" hidden>No valve matches that search.</p>
 
-<p class="sv-small">Jump to:{% for v in site.data.shunt_valves %}<a href="#{{ v.id }}">{{ v.name }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
-
-<p class="sv-small"><b>Conversions used:</b> cmH₂O = mmH₂O ÷ 10 · mmHg = mmH₂O × 0.0736 (1 mmHg = 13.6 mmH₂O). Medtronic publishes ranges at 5 → 50 mL/h; the nominal value shown is the range midpoint (the value Medtronic's StrataVarius displays).</p>
-
-{% for v in site.data.shunt_valves %}
+{% for g in groups %}
+{%- case g -%}
+{%- when "programmable" -%}{%- assign glabel = "Programmable valves" -%}{%- assign gdesc = "The setting is changed through the skin with a magnetic tool. Check the MRI tag before any scan." -%}
+{%- when "fixed" -%}{%- assign glabel = "Fixed-pressure valves" -%}{%- assign gdesc = "The opening pressure is set at manufacture. Includes fixed gravitational valves (GAV, paediGAV, DualSwitch, miniNAV)." -%}
+{%- when "addon" -%}{%- assign glabel = "Add-on siphon & gravity devices" -%}{%- assign gdesc = "Placed in series below a valve to add resistance when the patient is upright." -%}
+{%- else -%}{%- assign glabel = "Flow-regulated valves" -%}{%- assign gdesc = "These limit flow instead of holding a set pressure, so the converter cannot match them." -%}
+{%- endcase %}
+<section class="sv-group" data-kind="{{ g }}" aria-labelledby="grp-{{ g }}">
+<h2 id="grp-{{ g }}" class="sv-group-h">{{ glabel }}</h2>
+<p class="sv-small">{{ gdesc }}</p>
+{% for v in site.data.shunt_valves %}{% if v.kind == g %}
 {%- case v.kind -%}{%- when "programmable" -%}{%- assign klabel = "Programmable" -%}{%- when "fixed" -%}{%- assign klabel = "Fixed" -%}{%- when "addon" -%}{%- assign klabel = "Add-on device" -%}{%- else -%}{%- assign klabel = "Flow-regulated" -%}{%- endcase -%}
 {%- case v.mri.level -%}{%- when "ok" -%}{%- assign mtxt = "MRI: no setting change" -%}{%- when "check" -%}{%- assign mtxt = "MRI-resistant — still confirm" -%}{%- when "high" -%}{%- assign mtxt = "MRI may change the setting" -%}{%- else -%}{%- assign mtxt = "No setting to change" -%}{%- endcase -%}
 <article class="sv-card sv-kind-c-{{ v.kind }}" id="{{ v.id }}" data-kind="{{ v.kind }}" data-text="{{ v.name | downcase | escape }} {{ v.full_name | downcase | escape }} {{ v.maker | downcase | escape }} {{ v.summary | downcase | escape }} {{ klabel | downcase }}">
@@ -49,16 +63,7 @@ tags: ["shunt", "valve", "programmable", "Strata", "Hakim", "Certas", "Polaris",
   <p class="sv-card-sub">{{ v.full_name }} · {{ v.maker }} · {{ v.status }}</p>
   <div class="sv-card-body">
     <figure class="sv-xray">
-      {%- if v.xray.img -%}
-      <img src="{{ '/figures/shunts/' | append: v.xray.img | relative_url }}" alt="Radiograph of a {{ v.full_name | escape }}" loading="lazy">
-      <figcaption>{%- include shunt-credit.html key=v.xray.credit -%}</figcaption>
-      {%- if v.xray.more -%}
-      <img src="{{ '/figures/shunts/' | append: v.xray.more | relative_url }}" alt="More radiograph examples of a {{ v.full_name | escape }}" loading="lazy" style="margin-top:8px">
-      <figcaption>{%- include shunt-credit.html key=v.xray.more_credit -%}</figcaption>
-      {%- endif -%}
-      {%- else -%}
-      <div class="sv-noimg">No openly licensed radiograph available yet.{% if v.xray.ext %}<br><a href="{{ v.xray.ext.u }}" target="_blank" rel="noopener">{{ v.xray.ext.t }} ↗</a>{% endif %}</div>
-      {%- endif -%}
+      {% include shunt-figure.html v=v %}
     </figure>
     <div>
       <p>{{ v.summary }}</p>
@@ -133,27 +138,41 @@ tags: ["shunt", "valve", "programmable", "Strata", "Hakim", "Certas", "Polaris",
       {%- endif %}
 
       {%- if v.recalls %}{% for r in v.recalls %}<div class="sv-recall">⚠️ {{ r }}</div>{% endfor %}{% endif %}
-      {%- if v.pearls %}<details open><summary>Practical points from the manufacturer</summary><ul>{% for p in v.pearls %}<li>{{ p }}</li>{% endfor %}</ul></details>{% endif %}
+      {%- if v.pearls %}<details><summary>Practical points from the manufacturer</summary><ul>{% for p in v.pearls %}<li>{{ p }}</li>{% endfor %}</ul></details>{% endif %}
       {%- if v.sources %}<ul class="sv-sources">{% for s in v.sources %}<li><a href="{{ s.u }}" target="_blank" rel="noopener">{{ s.t }}</a></li>{% endfor %}</ul>{% endif %}
     </div>
   </div>
 </article>
+{% endif %}{% endfor %}
+</section>
 {% endfor %}
 
 <script>
 (function () {
   var q = document.getElementById('sv-q'), chips = document.querySelectorAll('.sv-chip'), kind = '';
+  var jump = document.getElementById('sv-jump'), empty = document.getElementById('sv-empty');
   var cards = Array.prototype.slice.call(document.querySelectorAll('.sv-card'));
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.sv-group'));
   function apply() {
-    var t = (q.value || '').toLowerCase().trim();
+    var t = (q.value || '').toLowerCase().trim(), any = false;
     cards.forEach(function (c) {
       var ok = (!kind || c.dataset.kind === kind) && (!t || c.dataset.text.indexOf(t) >= 0);
-      c.hidden = !ok;
+      c.hidden = !ok; if (ok) any = true;
     });
+    groups.forEach(function (g) { g.hidden = !g.querySelector('.sv-card:not([hidden])'); });
+    empty.hidden = any;
+  }
+  function setKind(k) {
+    kind = k; chips.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.kind === k ? 'true' : 'false'); });
   }
   q.addEventListener('input', apply);
-  chips.forEach(function (b) { b.addEventListener('click', function () {
-    kind = b.dataset.kind; chips.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); apply();
-  }); });
+  chips.forEach(function (b) { b.addEventListener('click', function () { setKind(b.dataset.kind); apply(); }); });
+  jump.addEventListener('change', function () {
+    var id = jump.value; if (!id) return;
+    var el = document.getElementById(id);
+    if (el && el.hidden) { q.value = ''; setKind(''); apply(); }
+    if (el) { history.replaceState(null, '', '#' + id); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    jump.value = '';
+  });
 })();
 </script>

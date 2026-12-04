@@ -1,0 +1,14 @@
+{%- comment -%}Image block for one valve. include.v = the valve; include.short = gallery tile (no "more" image unless it has a caption).{%- endcomment -%}
+{%- assign x = include.v.xray -%}
+{%- if x.img -%}
+{%- case x.type -%}{%- when "diagram" -%}{%- assign itype = "Diagram" -%}{%- when "photo" -%}{%- assign itype = "Photo" -%}{%- else -%}{%- assign itype = "X-ray" -%}{%- endcase -%}
+<img src="{{ '/figures/shunts/' | append: x.img | relative_url }}" alt="{{ itype }} of a {{ include.v.full_name | escape }}" loading="lazy">
+<figcaption>{% if x.type %}<span class="sv-imgtype">{{ itype }}</span> {% endif %}{% if x.caption %}{{ x.caption }} {% endif %}<span class="sv-credit">{%- include shunt-credit.html key=x.credit t=x.src_t u=x.src_u -%}</span></figcaption>
+{%- if x.more -%}{%- unless include.short and x.more_caption == nil -%}
+<img src="{{ '/figures/shunts/' | append: x.more | relative_url }}" alt="More images of a {{ include.v.full_name | escape }}" loading="lazy" class="sv-more-img">
+<figcaption>{% if x.more_caption %}{{ x.more_caption }} {% endif %}<span class="sv-credit">{%- include shunt-credit.html key=x.more_credit t=x.src_t u=x.src_u -%}</span></figcaption>
+{%- endunless -%}{%- endif -%}
+{%- if x.ext -%}<figcaption><a href="{{ x.ext.u }}" target="_blank" rel="noopener">{{ x.ext.t }} ↗</a></figcaption>{%- endif -%}
+{%- else -%}
+<div class="sv-noimg">No published image found yet.{% if x.ext %}<br><a href="{{ x.ext.u }}" target="_blank" rel="noopener">{{ x.ext.t }} ↗</a>{% endif %}</div>
+{%- endif -%}

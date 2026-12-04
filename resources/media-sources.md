@@ -14,6 +14,7 @@ Curated, reputable sources for **already-made** figures, diagrams, operative ill
 ## How images are handled (important)
 - **Linked, not copied:** Copyrighted figures (textbooks, the Neurosurgical Atlas, Rhoton collection, most journal figures) are **linked to their source**, not downloaded into this repo. Copying them here — especially on GitHub — would infringe copyright.
 - **Embedded only if openly licensed:** Images that are **public domain** or **Creative Commons** (Wikimedia Commons, Gray's/Sobotta historical plates, open-access CC-BY journal figures) may be embedded directly, **with attribution + license**.
+- **Exception — shunt valve identification:** the [Shunts tab]({{ '/shunts/xray-id/' | relative_url }}) also shows manufacturer and journal images of valves that have no openly licensed radiograph, so clinicians can recognise a device on X-ray. Each is credited and linked to its source under the image; a rights holder can ask for removal and the image is replaced with a link.
 - **Attribution format for embeds:** `*Source: <work>, <author/year>. <License>. via <site> (<url>).*`
 - **Source discipline:** Link copyrighted operative media rather than re-hosting it, and embed only public-domain or clearly open-licensed images with attribution.
 
