@@ -30,7 +30,9 @@ tags: ["shunt", "valve", "programmable", "Strata", "Hakim", "Certas", "Polaris",
   <button class="sv-chip" data-kind="flow" aria-pressed="false">Flow-regulated</button>
 </div>
 
-<p class="sv-small">Jump to: {% for v in site.data.shunt_valves %}<a href="#{{ v.id }}">{{ v.name }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+<p class="sv-small"><b>DP = differential pressure.</b> A DP valve opens when the pressure difference across it exceeds its setting. In gravitational valves the DP unit sets the lying opening pressure, and the gravitational unit adds to it only when upright.</p>
+
+<p class="sv-small">Jump to:{% for v in site.data.shunt_valves %}<a href="#{{ v.id }}">{{ v.name }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
 
 <p class="sv-small"><b>Conversions used:</b> cmH₂O = mmH₂O ÷ 10 · mmHg = mmH₂O × 0.0736 (1 mmHg = 13.6 mmH₂O). Medtronic publishes ranges at 5 → 50 mL/h; the nominal value shown is the range midpoint (the value Medtronic's StrataVarius displays).</p>
 
