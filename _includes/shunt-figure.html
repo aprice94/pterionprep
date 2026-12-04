@@ -1,14 +1,33 @@
-{%- comment -%}Image block for one valve. include.v = the valve; include.short = gallery tile (no "more" image unless it has a caption).{%- endcomment -%}
+{%- comment -%}
+Images for one valve: the main image (big, for recognising the type), the setting key (how to read the setting or pressure), and any extra image.
+include.v = the valve; include.short = gallery tile (extra image only when it has its own caption).
+{%- endcomment -%}
 {%- assign x = include.v.xray -%}
+{%- if include.v.kind == "programmable" or include.v.adjust -%}{%- assign keyh = "How to read the setting" -%}{%- else -%}{%- assign keyh = "How to read the pressure" -%}{%- endif -%}
+<div class="sv-media">
 {%- if x.img -%}
-{%- case x.type -%}{%- when "diagram" -%}{%- assign itype = "Diagram" -%}{%- when "photo" -%}{%- assign itype = "Photo" -%}{%- else -%}{%- assign itype = "X-ray" -%}{%- endcase -%}
-<img src="{{ '/figures/shunts/' | append: x.img | relative_url }}" alt="{{ itype }} of a {{ include.v.full_name | escape }}" loading="lazy">
-<figcaption>{% if x.type %}<span class="sv-imgtype">{{ itype }}</span> {% endif %}{% if x.caption %}{{ x.caption }} {% endif %}<span class="sv-credit">{%- include shunt-credit.html key=x.credit t=x.src_t u=x.src_u -%}</span></figcaption>
-{%- if x.more -%}{%- unless include.short and x.more_caption == nil -%}
-<img src="{{ '/figures/shunts/' | append: x.more | relative_url }}" alt="More images of a {{ include.v.full_name | escape }}" loading="lazy" class="sv-more-img">
-<figcaption>{% if x.more_caption %}{{ x.more_caption }} {% endif %}<span class="sv-credit">{%- include shunt-credit.html key=x.more_credit t=x.src_t u=x.src_u -%}</span></figcaption>
-{%- endunless -%}{%- endif -%}
-{%- if x.ext -%}<figcaption><a href="{{ x.ext.u }}" target="_blank" rel="noopener">{{ x.ext.t }} ↗</a></figcaption>{%- endif -%}
-{%- else -%}
-<div class="sv-noimg">No published image found yet.{% if x.ext %}<br><a href="{{ x.ext.u }}" target="_blank" rel="noopener">{{ x.ext.t }} ↗</a>{% endif %}</div>
+{%- case x.type -%}{%- when "diagram" -%}{%- assign itype = "Diagram" -%}{%- when "photo" -%}{%- assign itype = "Photo" -%}{%- else -%}{%- assign itype = "X-ray" -%}{%- endcase %}
+  <figure class="sv-fig{% if x.img_is_key %} sv-fig-key{% endif %}">
+    <span class="sv-fig-h">{% if x.img_is_key %}📐 {{ keyh }}{% else %}{{ itype }}{% endif %}</span>
+    <img src="{{ '/figures/shunts/' | append: x.img | relative_url }}" alt="{{ itype }} of a {{ include.v.full_name | escape }}" loading="lazy"{% if itype == "X-ray" %} class="sv-dark"{% endif %}>
+    <figcaption>{% if x.caption %}{{ x.caption }} {% endif %}<span class="sv-credit">{%- include shunt-credit.html key=x.credit t=x.src_t u=x.src_u -%}</span>{% if x.ext %} <a href="{{ x.ext.u }}" target="_blank" rel="noopener">{{ x.ext.t }} ↗</a>{% endif %}</figcaption>
+  </figure>
 {%- endif -%}
+{%- if x.key %}
+  <figure class="sv-fig sv-fig-key">
+    <span class="sv-fig-h">📐 {{ keyh }}</span>
+    <img src="{{ '/figures/shunts/' | append: x.key | relative_url }}" alt="How to read the setting of a {{ include.v.full_name | escape }} on X-ray" loading="lazy">
+    <figcaption>{% if x.key_caption %}{{ x.key_caption }} {% endif %}<span class="sv-credit">{%- include shunt-credit.html key=x.key_credit t=x.key_src_t u=x.key_src_u -%}</span></figcaption>
+  </figure>
+{%- endif -%}
+{%- if x.more -%}{%- unless include.short and x.more_caption == nil %}
+  <figure class="sv-fig">
+    <span class="sv-fig-h">More</span>
+    <img src="{{ '/figures/shunts/' | append: x.more | relative_url }}" alt="More images of a {{ include.v.full_name | escape }}" loading="lazy">
+    <figcaption>{% if x.more_caption %}{{ x.more_caption }} {% endif %}<span class="sv-credit">{%- if x.more_src_t -%}{%- include shunt-credit.html key=x.more_credit t=x.more_src_t u=x.more_src_u -%}{%- else -%}{%- include shunt-credit.html key=x.more_credit t=x.src_t u=x.src_u -%}{%- endif -%}</span></figcaption>
+  </figure>
+{%- endunless -%}{%- endif -%}
+{%- unless x.img %}
+  <div class="sv-noimg">No published image found yet.{% if x.ext %}<br><a href="{{ x.ext.u }}" target="_blank" rel="noopener">{{ x.ext.t }} ↗</a>{% endif %}</div>
+{%- endunless %}
+</div>

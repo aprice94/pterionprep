@@ -61,10 +61,8 @@ toc: false
     {%- if v.convertible and v.addon != true -%} <a class="sv-pill sv-mri-none" href="{{ '/shunts/converter/' | relative_url }}#m=valve&s={{ v.id }}&t=all&po=lying">Convert ↗</a>{%- endif %}
   </div>
   <p class="sv-card-sub">{{ v.full_name }} · {{ v.maker }} · {{ v.status }}</p>
+  {% include shunt-figure.html v=v %}
   <div class="sv-card-body">
-    <figure class="sv-xray">
-      {% include shunt-figure.html v=v %}
-    </figure>
     <div>
       <p>{{ v.summary }}</p>
       <table class="sv-facts">

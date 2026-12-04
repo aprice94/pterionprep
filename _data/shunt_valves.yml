@@ -35,10 +35,13 @@
     - {s: "8", p: 400, min: true, note: "Virtual off — flow-limiting, minimum 400 mmH2O"}
   mri: {level: check, label: "Resists unintended change at 3 T", after: "Confirm the setting after MRI (Integra)."}
   xray:
-    img: "certas-plus-vach2025.jpg"
-    more: "certas-plus-rhomberg2024.jpg"
+    img: "certas-plus-vach2025-zoom.jpg"
     credit: vach
-    more_credit: rhomberg
+    key: "certas-key-costello2020.jpg"
+    key_caption: "A: the small radiopaque marker on the inner edge of the dial (arrow) gives the setting; the marker at the cephalad end (arrowhead) shows laterality. B: settings 1–8 around the dial — this valve is at 4. Shown for the original CERTAS; the authors note CERTAS Plus looks identical on X-ray."
+    key_credit: "src"
+    key_src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 4"
+    key_src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
     features:
       - "Elongated valve; bright rectangular magnets on a central rotating construct."
       - "Setting = the overlay sector holding the magnet that has the tantalum ball beside it; a right-hand-side (RHS) marker orients the film."
@@ -83,10 +86,18 @@
     - {s: "200", p: 200, sys: 229, tol: 19}
   mri: {level: high, label: "Up to 3 T will not damage it but MAY CHANGE THE SETTING", after: "Always confirm the setting after MRI (X-ray or programmer). Repeated 3 T exposure may demagnetize the rotor and reduce programmability."}
   xray:
-    img: "hakim-programmable-vach2025.jpg"
-    more: "hakim-programmable-rhomberg2024.jpg"
-    credit: vach
-    more_credit: rhomberg
+    img: "hakim-programmable-costello2020.jpg"
+    caption: "HAKIM programmable on X-ray: the bright ring is the cam. The radiolucent notch on it (black arrow) points to the setting; the small marker (arrowhead) shows laterality; the central marker (white arrow) is at the cephalad end."
+    credit: "src"
+    src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 3A"
+    src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
+    more: "hakim-programmable-vach2025.jpg"
+    more_credit: "vach"
+    key: "hakim-programmable-key-integra.jpg"
+    key_caption: "Integra's reading chart: compare the radiopaque marker on the valve cam with the fixed right-hand-side marker. Every setting from 30 to 200 mmH₂O is drawn as it looks on X-ray; 70, 120 and 170 line up with the central cross."
+    key_credit: "src"
+    key_src_t: "Integra — Codman HAKIM Programmable Valve System procedure guide (EMEA), p. 6"
+    key_src_u: "https://app.sales.integralife.com/csf-management/programmable-valves/chpv/hakim-programmable-valve-procedure-guide-en.pdf"
     features:
       - "Small ring (cam) with an adjacent white dot — the radiopaque marker on the cam."
       - "Read the marker position against the fixed right-hand-side marker; settings 70, 120 and 170 sit on the central cross."
@@ -120,8 +131,16 @@
     - {s: "PL 2.5", p: 145, lo: 135, hi: 155, up: 157, up_lo: 147, up_hi: 167}
   mri: {level: high, label: "3 T will not damage the valve but may change the setting", after: "Check the performance level immediately after MRI (Medtronic)."}
   xray:
-    img: "medtronic-strata-rhomberg2024.jpg"
-    credit: rhomberg
+    img: "strata-ii-xray-costello2020.jpg"
+    caption: "Strata II on X-ray: a dense dial with a radiolucent notch (arrowhead) that points to the performance level; the arrow and two dots above it mark laterality."
+    credit: "src"
+    src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 6A"
+    src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
+    key: "strata-ii-key-costello2020.jpg"
+    key_caption: "The notch gives the performance level, 0.5 to 2.5 — this valve is at 1.5."
+    key_credit: "src"
+    key_src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 6B"
+    key_src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
     features:
       - "Bright, slightly irregular dense magnet inside a faint (mostly non-metallic) valve body."
       - "Performance level can be confirmed by X-ray, though Medtronic designed the hand tools to verify without one."
@@ -155,10 +174,15 @@
     - {s: "PL 2.5", p: 210, lo: 200, hi: 220}
   mri: {level: high, label: "3 T will not damage the valve but may change the setting", after: "Check the performance level immediately after MRI."}
   xray:
-    img: "strata-ii-nsc-giancardo2018.jpg"
-    credit: giancardo
+    img: "strata-nsc-key-costello2020.jpg"
+    type: "diagram"
+    img_is_key: true
+    caption: "Same dial as the Strata II — the notch gives the performance level 0.5 to 2.5 (here 0.5) — but the Strata NSC marker is an empty (outline) arrowhead."
+    credit: "src"
+    src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 7A"
+    src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
     features:
-      - "Dense magnet inside a faint valve body — radiographically similar to Strata II (the source dataset grouped them as 'Strata II – NSC')."
+      - "Same dense dial as the Strata II; the marker at the cephalad end is an empty (outline) arrowhead (Costello & Rassner 2020)."
   adjust: "Strata hand tools or StrataVarius; the NSC LP valve requires StrataVarius (45806) postoperatively."
   pearls:
     - "Same 'PL' number ≠ same pressure across Strata models: PL 2.5 is ~145 mmH2O on Strata II but ~210 on Strata NSC."
@@ -188,15 +212,16 @@
     - {s: "PL 2.5", p: 145, up: 157}
   mri: {level: check, label: "Designed to withstand unintended change up to 3.0 T", after: "Medtronic still advises verifying the performance level after MRI. MR Conditional 1.5/3 T (max spatial gradient 1900 G/cm)."}
   xray:
-    img: "stratamr-costello2020.jpg"
+    img: "stratamr-key-costello2020.jpg"
     type: diagram
-    caption: "Diagram of the first-generation StrataMR dial (levels 0.5–2.5). StrataMR II looks similar on X-ray but adds an extra tantalum marker; Medtronic shows the valve itself on its product page (link below)."
+    img_is_key: true
+    caption: "First-generation StrataMR dial: the notch gives the performance level 0.5 to 2.5 (here 0.5). StrataMR II looks similar on X-ray but adds an extra tantalum marker; Medtronic shows the valve itself on its product page (link below)."
     credit: src
     src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 7B"
     src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
     features:
       - "An additional tantalum marker distinguishes StrataMR II from the first-generation StrataMR (FDA K212641)."
-    ext: {t: "Medtronic StrataMR II product page", u: ""}
+    ext: {t: "Medtronic StrataMR II product page", u: "https://www.medtronic.com/en-us/healthcare-professionals/products/neurological/hydrocephalus-therapy/shunts-valves/strata-mr-ii-adjustable-pressure-valve-shunt.html"}
   adjust: "StrataMR four-tool set (locator, guider, indicator, adjustment — 45909SMR); tools are not position-dependent."
   recalls:
     - "Predecessor StrataMR (2016): FDA Class 1 recall Z-1702-2017 (2/22/2017–9/19/2017) — locator-tool misalignment could set the rotor wrong → higher opening pressure and underdrainage."
@@ -240,8 +265,16 @@
       settings: [{s: "1", p: 10, up: 210}, {s: "2", p: 40, up: 240}, {s: "3", p: 80, up: 280}, {s: "4", p: 110, up: 310}, {s: "5", p: 140, up: 340}]
   mri: {level: check, label: "MRI-stable (magnetic lock); MR Conditional 1.5/3 T", after: "Sophysa still recommends checking the setting before and after MRI; valve rotation during a 3 T exposure can change it."}
   xray:
-    img: "polaris-spv-giancardo2018.jpg"
-    credit: giancardo
+    img: "polaris-xray-costello2020.jpg"
+    caption: "Polaris on X-ray: two square magnets, with the round position markers beside them. The curved line marks the inlet end; no dot next to it means the SPV-140 range."
+    credit: "src"
+    src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 5A"
+    src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
+    key: "polaris-key-sophysa.jpg"
+    key_caption: "Top: positions 1–5 — position 1 is the marker nearest the inlet connector. Bottom: dots to the left of the inlet give the range — none = SPV-140, one = SPV, two = SPV-300, three = SPV-400."
+    key_credit: "src"
+    key_src_t: "Sophysa — Polaris valve IFU (NT118 Rev007), Figs. 9 and 10"
+    key_src_u: "https://www.sophysa.com/wp-content/uploads/2023/05/NT118_rev007_24_08_2015_EN_FR.pdf?dl=1"
     features:
       - "Two square magnets in a round, mostly radiolucent body; arrow-shaped connectors show flow direction."
       - "Titanium studs on the right side mark the 5 rotor positions; radiopaque range dots left of the inlet: 0 = 10–140, 1 = 30–200, 2 = 50–300, 3 = 80–400."
@@ -278,10 +311,13 @@
       settings: [{s: "1", p: 80}, {s: "2", p: 120}, {s: "3", p: 150}, {s: "4", p: 190}, {s: "5", p: 230}, {s: "6", p: 270}, {s: "7", p: 330}, {s: "8", p: 400}]
   mri: {level: high, label: "MR Conditional 1.5/3 T but NO magnetic lock — high risk of accidental change", after: "Check the setting before AND after every MRI (adjustment kit or X-ray)."}
   xray:
-    img: "sophy-sm8-vach2025.jpg"
-    more: "sophy-sm8-rhomberg2024.jpg"
+    img: "sophy-sm8-vach2025-zoom.jpg"
     credit: vach
-    more_credit: rhomberg
+    key: "sophy-sm8-key-sophysa.jpg"
+    key_caption: "Real X-rays of all 8 positions (standard SM8 range, 30–200 mmH₂O). One, two and three radiopaque points mark Low (1), Medium (5) and High (7); position 1 is nearest the inlet connector."
+    key_credit: "src"
+    key_src_t: "Sophysa — Sophy adjustable pressure valve IFU (NT110), Fig. 8"
+    key_src_u: "https://www.sophysa.com/wp-content/uploads/2023/05/NT110_ML_SD_Rev000_2019-10-1.pdf?dl=1"
     features:
       - "Two square magnets inside a faint round outline; arrow-shaped connectors."
       - "Radiopaque dots read the 8 positions directly; range dots left of the inlet (0–3) identify the range."
@@ -310,7 +346,8 @@
   xray:
     img: "sophy-sm3-sophysa.jpg"
     type: diagram
-    caption: "Sophy valve, top view. The titanium studs [10] on the right mark the rotor positions — three on the SM3 (eight on the SM8). [2] suture holes, [4] flow arrow."
+    img_is_key: true
+    caption: "Sophy valve, top view. The titanium studs [10] on the right mark the rotor positions — three on the SM3 (positions 1, 2, 3 = 50, 110, 170 mmH₂O), eight on the SM8. [2] suture holes, [4] flow arrow."
     credit: src
     src_t: "Sophysa — Sophy adjustable pressure valve IFU (NT110), Fig. 3"
     src_u: "https://www.sophysa.com/wp-content/uploads/2023/05/NT110_ML_SD_Rev000_2019-10-1.pdf?dl=1"
@@ -336,10 +373,13 @@
   range_text: "DP 0–20 cmH2O in 1-cmH2O steps (factory preset 5) · gravitational unit none / 10 / 15 / 20 / 25 / 30 / 35 cmH2O"
   mri: {level: ok, label: "MR Conditional ≤3 T — no setting change", after: "Miethke: verification after MRI is not required."}
   xray:
-    img: "progav-2-vach2025.jpg"
-    more: "progav-2-rhomberg2024.jpg"
+    img: "progav-2-vach2025-zoom.jpg"
     credit: vach
-    more_credit: rhomberg
+    key: "progav-2-key-costello2020.jpg"
+    key_caption: "Six dots form a triangle; its tip points to the setting on the 0–20 cmH₂O scale (here 14). The saucer-shaped lucency on the side marks laterality."
+    key_credit: "src"
+    key_src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 8D"
+    key_src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
     features:
       - "Round titanium valve; four rotor magnets show as white dots in opposite pairs."
       - "Two black burr holes mark the rotor's rear; the gap between the two front magnets (triangle apex) points to the setting."
@@ -372,8 +412,16 @@
   range_text: "DP 0–20 cmH2O · gravitational unit none / 10 / 15 / 20 / 25 / 30 / 35 cmH2O (20 and 25 are the standard levels)"
   mri: {level: ok, label: "MR Conditional ≤3 T — no setting change", after: "Miethke: verification after MRI is not required."}
   xray:
-    img: "progav-1-rhomberg2024.jpg"
-    credit: rhomberg
+    img: "progav-xray-costello2020.jpg"
+    caption: "proGAV on X-ray: round valve with a central dial that has squared, pointed ends; the flat lucent outer margin (arrow) marks laterality."
+    credit: "src"
+    src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 8A"
+    src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
+    key: "progav-key-costello2020.jpg"
+    key_caption: "The pointed end of the dial gives the setting on the 0–20 cmH₂O scale (here 3)."
+    key_credit: "src"
+    key_src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 8B"
+    key_src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
     features:
       - "Round titanium valve with a central rotor; the rotor position is read against the scale (0–20 cmH2O)."
   adjust: "proGAV Verification Tool, Adjustment Tool, Checkmate."
@@ -402,6 +450,7 @@
   mri: {level: ok, label: "MR Conditional ≤3 T — no setting change; Active-Lock", after: "Miethke: no X-ray verification after MRI needed."}
   xray:
     img: "mblue-miethke.jpg"
+    img_is_key: true
     caption: "X-ray with Miethke's reading key: the triangular tip points to the gravitational setting (0–40 cmH₂O); no setting is possible in the sector between 40 and 0."
     credit: src
     src_t: "Miethke — M.blue & M.blue plus brochure (EN), p. 19"
@@ -438,6 +487,7 @@
   mri: {level: ok, label: "MR Conditional ≤3 T — no setting change", after: "Miethke: no verification after MRI needed."}
   xray:
     img: "mblue-plus-miethke.jpg"
+    img_is_key: true
     caption: "Left: the adjustable DP unit (proGAV 2.0 type) set to 14 cmH₂O. Right: the M.blue gravitational unit set to 20 cmH₂O."
     credit: src
     src_t: "Miethke — M.blue plus IFU (IFU_12 V02), Fig. 5 and 7"
@@ -470,6 +520,11 @@
     credit: src
     src_t: "Miethke — proSA IFU (IFU_38 V09), Fig. 13"
     src_u: "https://www.miethke.com/fileadmin/user_upload/user_upload/Downloads/Verstellbare_Ventile/proSA/IFU_38_DE_EN_FR_ES_V09_WEB.pdf"
+    key: "prosa-key-costello2020.jpg"
+    key_caption: "The rotor tip points to the setting on the 0–40 cmH₂O scale (here 30); a scalloped lucency marks laterality."
+    key_credit: "src"
+    key_src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 8C"
+    key_src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
     features: ["The rotor tip indicates the setting; a cut-out in the casing ring marks orientation."]
   adjust: "proSA Verification Tool + Adjustment Tool / Checkmate (masterdisc to check the tool)."
   sources:
@@ -495,8 +550,13 @@
     - {s: "High", p: 130, tol: 10}
   mri: {level: none, label: "Fixed valve — no setting to change", after: "No setting check needed."}
   xray:
-    img: "hakim-precision-fixed-rhomberg2024.jpg"
+    img: "hakim-precision-rhomberg2024-b1.jpg"
     credit: rhomberg
+    key: "hakim-precision-key-costello2020.jpg"
+    key_caption: "In-line model: the number of dots in the valve gives the pressure version — 1 dot very low, 2 low, 3 low-medium, 4 high-medium, 5 high."
+    key_credit: "src"
+    key_src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 11B"
+    key_src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
     features: ["Small metallic ball-in-cone housing; no adjustable cam or rotor."]
   pearls:
     - "Some newer labels read only 'Medium Range' without a number — check the package label or implant record."
@@ -522,8 +582,12 @@
     - {s: "PL 2.0", p: 115, lo: 105, hi: 125, up: 130, up_lo: 120, up_hi: 140}
   mri: {level: none, label: "Non-metallic — no MRI/CT interference", after: "No setting check needed."}
   xray:
-    img: "medtronic-delta-rhomberg2024.jpg"
-    credit: rhomberg
+    img: "delta-key-costello2020.jpg"
+    img_is_key: true
+    caption: "Left: a Delta valve on X-ray — the body is invisible; two stacked arrowheads mean performance level 2.0. Right: the code for each level (0.5 bar + arrow, 1.0 arrow, 1.5 dot + arrow, 2.0 two arrows)."
+    credit: "src"
+    src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 9"
+    src_u: "https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2024/04/CSF-Shunt-Valves-update-2020.pdf"
     features:
       - "Valve body is essentially radiolucent — look for the radiopaque arrow/dot code: PL 0.5 = bar + arrow, 1.0 = single arrow, 1.5 = dot + arrow, 2.0 = double arrow."
   sources:
@@ -549,6 +613,7 @@
   mri: {level: none, label: "Non-metallic — no MRI/CT interference", after: "No setting check needed."}
   xray:
     img: "csf-flow-control-costello2020.jpg"
+    img_is_key: true
     caption: "Left: a medium-pressure valve on X-ray — the body is invisible; only the small radiopaque dot code shows. Right: the code for each pressure version."
     credit: src
     src_t: "Costello JE, Rassner UA. An update on programmable CSF shunt valves. Neurographics 2020;10:26–32, Fig. 10"
@@ -574,6 +639,7 @@
   xray:
     img: "sophy-sm1-sophysa.jpg"
     type: diagram
+    img_is_key: true
     caption: "Sophysa's X-ray identification chart: 1 dot = SM1-L (50 mmH₂O), 2 dots = SM1-M (110), 3 dots = SM1-H (170)."
     credit: src
     src_t: "Sophysa — Sophy Mini SM1 brochure (2026)"
@@ -607,6 +673,7 @@
   mri: {level: none, label: "MR Conditional ≤3 T; fixed", after: "No setting check needed."}
   xray:
     img: "gav-2-miethke.jpg"
+    img_is_key: true
     caption: "X-ray code for each pressure pair (lying / upright, cmH₂O)."
     credit: src
     src_t: "Miethke — GAV 2.0 IFU (IFU_61 V04), Fig. 4"
@@ -725,6 +792,7 @@
   xray:
     img: "mininav-miethke.jpg"
     type: diagram
+    img_is_key: true
     caption: "How each pressure level shows on X-ray: the shapes of the two valve ends."
     credit: src
     src_t: "Miethke — miniNAV brochure (EN), p. 2"
@@ -751,7 +819,7 @@
   not_convertible_reason: "No publicly accessible manufacturer document gives the numeric pressure for each colour band — check the implant record / package label."
   mri: {level: none, label: "Fixed valve", after: "No setting check needed."}
   xray:
-    img: "integra-dp-rhomberg2024.jpg"
+    img: "integra-dp-rhomberg2024-d1.jpg"
     credit: rhomberg
     features: ["Two small metallic in-line housings (the paired ball-in-cone mechanisms)."]
   sources:
@@ -772,7 +840,7 @@
   not_convertible_reason: "Historic device; no current manufacturer pressure documentation."
   mri: {level: none, label: "Fixed valve", after: "No setting check needed."}
   xray:
-    img: "spitz-holter-rhomberg2024.jpg"
+    img: "spitz-holter-rhomberg2024-j2.jpg"
     credit: rhomberg_holter
     features: ["Cylindrical in-line valve with metal end segments, often just below a burr-hole reservoir ring."]
 
@@ -793,6 +861,7 @@
   mri: {level: none, label: "MR Conditional ≤3 T; fixed", after: "No setting check needed."}
   xray:
     img: "sa-2-miethke.jpg"
+    img_is_key: true
     caption: "X-ray code for each pressure level (10–35 cmH₂O)."
     credit: src
     src_t: "Miethke — SHUNTASSISTANT 2.0 IFU (IFU_34 V04), Fig. 4"
@@ -919,11 +988,14 @@
   not_convertible_reason: "Regulates flow, not opening pressure — no setting maps to a single pressure."
   mri: {level: none, label: "MR Conditional ≤3 T (max gradient 3500 G/cm); flow characteristics unaffected", after: "No setting."}
   xray:
-    img: "osv-ii-integra.jpg"
-    caption: "OSV II Low Pro (left) and OSV II (right)."
+    img: "osv-ii-integra-std.jpg"
+    caption: "OSV II on X-ray."
     credit: src
     src_t: "Integra — OSV II Valve System IFU (BL515010 Rev A), Fig. 8"
     src_u: "https://app.sales.integralife.com/csf-management/flow-regulation-valves/ifus/integra-osvii-valve-unit-valve-system-low-pro-ifu-rev-a.pdf"
+    more: "osv-ii-lowpro-integra.jpg"
+    more_caption: "OSV II Low Pro on X-ray."
+    more_credit: "src"
     features: ["Low Flow model has a black radiopaque flow-direction arrow that distinguishes it from OSV II."]
   pearls:
     - "OSV II for drainage ≈ CSF secretion (18–30 mL/h); Low Flow model for 8–17 mL/h."

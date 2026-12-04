@@ -10,7 +10,12 @@ toc: false
 
 {% include shunt-nav.html active="xray" %}
 
-<p class="sv-lead">Two steps: <b>sort the valve by its overall shape</b> (below), then <b>find it in the gallery</b> and use its cue to read the setting. Click any image to enlarge. Each image is credited to its source — open-access papers and the manufacturers' own instructions and brochures. Diagrams and photos are labelled; where a manufacturer publishes no X-ray, the photo shows which part is radiopaque.</p>
+<p class="sv-lead">Two steps: <b>sort the valve by its overall shape</b>, then <b>find it in the gallery</b>. Every programmable valve has a <b>📐 How to read the setting</b> chart right under its X-ray. Click any image to enlarge. Images are credited to their sources — open-access papers and the manufacturers' own instructions and brochures.</p>
+
+<div class="sv-readkeys">
+  <b>📐 Read the setting of:</b>
+  {%- for v in site.data.shunt_valves -%}{%- if v.kind == "programmable" or v.adjust %} <a href="#x-{{ v.id }}">{{ v.name }}</a>{% endif %}{%- endfor %}
+</div>
 
 <h2 id="first-look">First-look sorting</h2>
 <div class="callout-grid">
@@ -34,12 +39,12 @@ toc: false
 <h3 id="gal-{{ g }}" class="sv-gal-h">{{ glabel }}</h3>
 <div class="sv-gallery">
 {%- for v in site.data.shunt_valves -%}{%- if v.kind == g %}
-  <figure class="sv-gal" id="x-{{ v.id }}">
-    <b><a href="{{ '/shunts/valves/' | relative_url }}#{{ v.id }}">{{ v.name }}</a></b>
+  <article class="sv-gal" id="x-{{ v.id }}">
+    <h4 class="sv-gal-name"><a href="{{ '/shunts/valves/' | relative_url }}#{{ v.id }}">{{ v.name }}</a></h4>
     <span class="sv-muted">{{ v.maker }} · {{ v.status }}</span>
     {% include shunt-figure.html v=v short=true %}
     {%- if v.xray.features %}<ul>{% for f in v.xray.features %}<li>{{ f }}</li>{% endfor %}</ul>{% endif %}
-  </figure>
+  </article>
 {%- endif -%}{%- endfor %}
 </div>
 {%- endfor %}
