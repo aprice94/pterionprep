@@ -82,7 +82,7 @@ Miethke's IFUs give the cleanest model. With P<sub>L</sub> the valve opening pre
 - **Lying:** IVP = P<sub>L</sub> + P<sub>B</sub>
 - **Upright:** IVP = P<sub>H</sub> − P<sub>S</sub> − P<sub>B</sub> — i.e., the hydrostatic column pulls CSF out unless the valve's upright opening pressure nearly matches it.
 
-In an upright adult the column is tens of centimetres (42 cm in Miethke's worked example), far above any lying setting — so a differential-pressure valve alone lets IVP fall well below zero when the patient stands: **overdrainage**, with slit ventricles, low-pressure headache, hygroma or subdural haematoma. Raising the setting to stop it simply under-drains the patient when lying. The fix is a device that adds resistance **only upright**, which is what the next two sections are about.
+In an upright adult the column is tens of centimetres (42 cm in Miethke's worked example), far above any lying setting — so a differential-pressure (DP) valve alone lets IVP fall well below zero when the patient stands: **overdrainage**, with slit ventricles, low-pressure headache, hygroma or subdural haematoma. Raising the setting to stop it simply under-drains the patient when lying. The fix is a device that adds resistance **only upright**, which is what the next two sections are about.
 
 Medtronic simulates the upright patient by testing at **−50 cmH₂O** hydrostatic pressure; Miethke aims for a slightly negative standing IVP (the DualSwitch valve targets −5 to +5 cmH₂O).
 
